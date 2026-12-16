@@ -1,0 +1,6 @@
+{
+  "entry": "charniere",
+  "description": "filament",
+  "params": {"kind": "pin", "knuckles": 4},
+  "expect": {}
+}

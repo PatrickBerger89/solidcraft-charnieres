@@ -1,0 +1,6 @@
+{
+  "entry": "charniere",
+  "description": "etroite",
+  "params": {"width": 7, "holes": 0, "knuckles": 3, "length": 25},
+  "expect": {}
+}

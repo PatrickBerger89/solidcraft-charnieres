@@ -1,0 +1,6 @@
+{
+  "entry": "charniere",
+  "description": "anglais",
+  "params": {"lang": "en", "kind_en": "pin", "length_en": 60, "width_en": 25, "holes_en": 3, "screw_d_en": 3},
+  "expect": {}
+}

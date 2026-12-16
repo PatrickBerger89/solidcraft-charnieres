@@ -1,0 +1,6 @@
+{
+  "entry": "charniere",
+  "description": "longue",
+  "params": {"length": 120, "width": 30, "thickness": 3, "knuckle_d": 9, "knuckles": 7, "holes": 4, "screw_d": 4, "clearance": 0.5},
+  "expect": {}
+}

@@ -1,0 +1,24 @@
+[package]
+name = "charnieres"
+version = "1.1.2"
+edition.workspace = true
+license.workspace = true
+description = "Charnières / Hinges, un plugin SolidCraft : charnières à imprimer, d'une pièce ou à axe en filament"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[example]]
+name = "charnieres-manifest"
+path = "examples/manifest.rs"
+
+[dependencies]
+omicore.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wit-bindgen.workspace = true
+
+[dev-dependencies]
+omicore = { workspace = true, features = ["fake"] }

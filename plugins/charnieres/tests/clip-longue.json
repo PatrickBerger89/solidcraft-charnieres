@@ -1,0 +1,6 @@
+{
+  "entry": "charniere",
+  "description": "clip-longue",
+  "params": {"kind": "clip", "length": 80, "knuckles": 7, "knuckle_d": 8, "thickness": 3, "holes": 3, "clearance": 0.3},
+  "expect": {}
+}

@@ -1,0 +1,6 @@
+{
+  "entry": "charniere",
+  "description": "clip",
+  "params": {"kind": "clip"},
+  "expect": {}
+}
