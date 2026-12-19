@@ -1,6 +1,6 @@
 [package]
 name = "charnieres"
-version = "1.1.2"
+version = "1.1.3"
 edition.workspace = true
 license.workspace = true
 description = "Charnières / Hinges, un plugin SolidCraft : charnières à imprimer, d'une pièce ou à axe en filament"
